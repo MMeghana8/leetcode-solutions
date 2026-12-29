@@ -83,4 +83,8 @@ My goal is to become confident in solving DSA problems, strengthen my programmin
 |  |
 | ------- |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/MMeghana8/leetcode-solutions/tree/master/0026-remove-duplicates-from-sorted-array) |
+## Math
+|  |
+| ------- |
+| [2520-count-the-digits-that-divide-a-number](https://github.com/MMeghana8/leetcode-solutions/tree/master/2520-count-the-digits-that-divide-a-number) |
 <!---LeetCode Topics End-->
