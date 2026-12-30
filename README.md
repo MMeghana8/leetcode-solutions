@@ -89,6 +89,7 @@ My goal is to become confident in solving DSA problems, strengthen my programmin
 | [0009-palindrome-number](https://github.com/MMeghana8/leetcode-solutions/tree/master/0009-palindrome-number) |
 | [0231-power-of-two](https://github.com/MMeghana8/leetcode-solutions/tree/master/0231-power-of-two) |
 | [0258-add-digits](https://github.com/MMeghana8/leetcode-solutions/tree/master/0258-add-digits) |
+| [0507-perfect-number](https://github.com/MMeghana8/leetcode-solutions/tree/master/0507-perfect-number) |
 | [1281-subtract-the-product-and-sum-of-digits-of-an-integer](https://github.com/MMeghana8/leetcode-solutions/tree/master/1281-subtract-the-product-and-sum-of-digits-of-an-integer) |
 | [2520-count-the-digits-that-divide-a-number](https://github.com/MMeghana8/leetcode-solutions/tree/master/2520-count-the-digits-that-divide-a-number) |
 ## Simulation
