@@ -79,6 +79,7 @@ My goal is to become confident in solving DSA problems, strengthen my programmin
 |  |
 | ------- |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/MMeghana8/leetcode-solutions/tree/master/0026-remove-duplicates-from-sorted-array) |
+| [0053-maximum-subarray](https://github.com/MMeghana8/leetcode-solutions/tree/master/0053-maximum-subarray) |
 | [0169-majority-element](https://github.com/MMeghana8/leetcode-solutions/tree/master/0169-majority-element) |
 | [1480-running-sum-of-1d-array](https://github.com/MMeghana8/leetcode-solutions/tree/master/1480-running-sum-of-1d-array) |
 | [2404-most-frequent-even-element](https://github.com/MMeghana8/leetcode-solutions/tree/master/2404-most-frequent-even-element) |
@@ -130,6 +131,7 @@ My goal is to become confident in solving DSA problems, strengthen my programmin
 ## Divide and Conquer
 |  |
 | ------- |
+| [0053-maximum-subarray](https://github.com/MMeghana8/leetcode-solutions/tree/master/0053-maximum-subarray) |
 | [0169-majority-element](https://github.com/MMeghana8/leetcode-solutions/tree/master/0169-majority-element) |
 ## Sorting
 |  |
@@ -139,4 +141,8 @@ My goal is to become confident in solving DSA problems, strengthen my programmin
 |  |
 | ------- |
 | [0169-majority-element](https://github.com/MMeghana8/leetcode-solutions/tree/master/0169-majority-element) |
+## Dynamic Programming
+|  |
+| ------- |
+| [0053-maximum-subarray](https://github.com/MMeghana8/leetcode-solutions/tree/master/0053-maximum-subarray) |
 <!---LeetCode Topics End-->
