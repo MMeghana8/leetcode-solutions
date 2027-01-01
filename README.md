@@ -79,6 +79,7 @@ My goal is to become confident in solving DSA problems, strengthen my programmin
 |  |
 | ------- |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/MMeghana8/leetcode-solutions/tree/master/0026-remove-duplicates-from-sorted-array) |
+| [0169-majority-element](https://github.com/MMeghana8/leetcode-solutions/tree/master/0169-majority-element) |
 | [1480-running-sum-of-1d-array](https://github.com/MMeghana8/leetcode-solutions/tree/master/1480-running-sum-of-1d-array) |
 | [2404-most-frequent-even-element](https://github.com/MMeghana8/leetcode-solutions/tree/master/2404-most-frequent-even-element) |
 ## Two Pointers
@@ -119,9 +120,23 @@ My goal is to become confident in solving DSA problems, strengthen my programmin
 ## Hash Table
 |  |
 | ------- |
+| [0169-majority-element](https://github.com/MMeghana8/leetcode-solutions/tree/master/0169-majority-element) |
 | [2404-most-frequent-even-element](https://github.com/MMeghana8/leetcode-solutions/tree/master/2404-most-frequent-even-element) |
 ## Counting
 |  |
 | ------- |
+| [0169-majority-element](https://github.com/MMeghana8/leetcode-solutions/tree/master/0169-majority-element) |
 | [2404-most-frequent-even-element](https://github.com/MMeghana8/leetcode-solutions/tree/master/2404-most-frequent-even-element) |
+## Divide and Conquer
+|  |
+| ------- |
+| [0169-majority-element](https://github.com/MMeghana8/leetcode-solutions/tree/master/0169-majority-element) |
+## Sorting
+|  |
+| ------- |
+| [0169-majority-element](https://github.com/MMeghana8/leetcode-solutions/tree/master/0169-majority-element) |
+## Boyer–Moore Majority Vote Algorithm
+|  |
+| ------- |
+| [0169-majority-element](https://github.com/MMeghana8/leetcode-solutions/tree/master/0169-majority-element) |
 <!---LeetCode Topics End-->
