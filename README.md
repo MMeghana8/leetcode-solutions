@@ -79,6 +79,7 @@ My goal is to become confident in solving DSA problems, strengthen my programmin
 |  |
 | ------- |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/MMeghana8/leetcode-solutions/tree/master/0026-remove-duplicates-from-sorted-array) |
+| [1480-running-sum-of-1d-array](https://github.com/MMeghana8/leetcode-solutions/tree/master/1480-running-sum-of-1d-array) |
 ## Two Pointers
 |  |
 | ------- |
@@ -110,4 +111,8 @@ My goal is to become confident in solving DSA problems, strengthen my programmin
 |  |
 | ------- |
 | [0231-power-of-two](https://github.com/MMeghana8/leetcode-solutions/tree/master/0231-power-of-two) |
+## Prefix Sum
+|  |
+| ------- |
+| [1480-running-sum-of-1d-array](https://github.com/MMeghana8/leetcode-solutions/tree/master/1480-running-sum-of-1d-array) |
 <!---LeetCode Topics End-->
